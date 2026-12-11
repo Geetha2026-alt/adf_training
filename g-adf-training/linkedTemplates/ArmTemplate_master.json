@@ -7,10 +7,6 @@
 			"metadata": "Data Factory name",
 			"defaultValue": "g-adf-training"
 		},
-		"LS_SQL_SERVER_password": {
-			"type": "secureString",
-			"metadata": "Secure string for 'password' of 'LS_SQL_SERVER'"
-		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://gstorage2026.dfs.core.windows.net/"
@@ -34,6 +30,10 @@
 		"TGR_EVENT_SIMPLE_properties_typeProperties_scope": {
 			"type": "string",
 			"defaultValue": "/subscriptions/9aaa2e20-a4a0-4974-be9e-2befb0037c99/resourceGroups/mytrainingresource/providers/Microsoft.Storage/storageAccounts/gstorage2026"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"type": "string",
+			"defaultValue": "https://key-demo123.vault.azure.net/"
 		},
 		"containerUri": {
 			"type": "string",
@@ -62,11 +62,11 @@
 					"factoryName": {
 						"value": "[parameters('factoryName')]"
 					},
-					"LS_SQL_SERVER_password": {
-						"value": "[parameters('LS_SQL_SERVER_password')]"
-					},
 					"LS_ADLS_properties_typeProperties_url": {
 						"value": "[parameters('LS_ADLS_properties_typeProperties_url')]"
+					},
+					"AzureKeyVault1_properties_typeProperties_baseUrl": {
+						"value": "[parameters('AzureKeyVault1_properties_typeProperties_baseUrl')]"
 					},
 					"LS_SQL_SERVER_properties_typeProperties_server": {
 						"value": "[parameters('LS_SQL_SERVER_properties_typeProperties_server')]"

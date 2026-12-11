@@ -5,9 +5,6 @@
 		"factoryName": {
 			"value": "g-adf-training"
 		},
-		"LS_SQL_SERVER_password": {
-			"value": ""
-		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://gstorage2026.dfs.core.windows.net/"
 		},
@@ -25,6 +22,9 @@
 		},
 		"TGR_EVENT_SIMPLE_properties_typeProperties_scope": {
 			"value": "/subscriptions/9aaa2e20-a4a0-4974-be9e-2befb0037c99/resourceGroups/mytrainingresource/providers/Microsoft.Storage/storageAccounts/gstorage2026"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://key-demo123.vault.azure.net/"
 		},
 		"containerUri": {
 			"value": ""
