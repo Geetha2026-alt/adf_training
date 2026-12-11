@@ -1,0 +1,22 @@
+{
+	"name": "g-adf-training",
+	"properties": {
+		"globalParameters": {
+			"email_recipient": {
+				"type": "string",
+				"value": "geethapriyaramachandran@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "acf1ce74-2570-4402-a490-994cee4acf9f",
+		"tenantId": "44a2dc68-c6a9-403c-a1b2-348d4edb80b2"
+	}
+}
